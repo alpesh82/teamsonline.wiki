@@ -2,6 +2,7 @@ Common URLs and Azure AD
 ==========================
 login.microsoftonline.com
 login.windows.net
+aadcdn.msauth.net
 aadcdn.msftauth.net
 autologon.microsoftazuread-sso.com
 graph.windows.net
